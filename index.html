@@ -5,7 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="description" content="工藤 健（KUDO KEN）のリンク集。公式LINE特典、電子書籍図書館 THE LIFERARY、note へのリンクをまとめています。" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="icons/icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#0b1a30" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KUDO KEN" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
     <title>KUDO KEN リンク集</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -270,15 +277,8 @@
 
         <li>
           <a class="link-card" href="https://kudoken0923.github.io/the-liferary/" target="_blank" rel="noopener">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5.5 18.5V6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12.5" />
-                <path d="M11 18.5V4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v14.5" />
-                <path d="M15.9 18.5 18.2 7.5h2.3l-2.3 11" />
-                <path d="M3.5 18.5h17" />
-                <path d="M4 21.5h16" />
-                <path d="M6.5 18.5v3M17.5 18.5v3" />
-              </svg>
+            <span class="icon brand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="7" width="3.2" height="11" rx="0.5" fill="#12322a"/><rect x="7.6" y="5" width="3.2" height="13" rx="0.5" fill="#c9a24b"/><polygon points="12.7,18 15.9,18 17.5,6.8 14.3,6.8" fill="#5b7f63"/><rect x="2.6" y="18.7" width="18.8" height="1.7" rx="0.85" fill="#c9a24b"/></svg>
             </span>
             <span class="texts">
               <span class="card-title">THE LIFERARY（電子書籍図書館）</span>
@@ -305,13 +305,8 @@
 
         <li>
           <a class="link-card" href="https://kudoken0923.github.io/life-book-lp/" target="_blank" rel="noopener">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3.5 19.3A2.3 2.3 0 0 1 5.8 17h6.7V3.5H5.8a2.3 2.3 0 0 0-2.3 2.3v13.5Z" />
-                <path d="M3.5 19.3A2.3 2.3 0 0 0 5.8 21.5h6.7V17" />
-                <path d="M19.9 3.4a1.85 1.85 0 0 1 0 2.6l-7.4 7.4-3.2.9.9-3.2 7.4-7.4a1.85 1.85 0 0 1 2.3-.3Z" />
-                <path d="M17.4 5.9l1.9 1.9" />
-              </svg>
+            <span class="icon brand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4 C12 5.9 12.7 4.9 14 4.3" fill="none" stroke="#4c9a6c" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="10.2" cy="3.6" rx="2" ry="1.05" transform="rotate(-32 10.2 3.6)" fill="#4c9a6c"/><ellipse cx="14.6" cy="3.2" rx="2" ry="1.05" transform="rotate(28 14.6 3.2)" fill="#67b183"/><path d="M12 20.2c-1.9-1.5-4.3-2.2-7-2.2-.55 0-1-.45-1-1V6.6c0-.55.45-1 1-1 2.7 0 5.1.7 7 2.2 1.9-1.5 4.3-2.2 7-2.2.55 0 1 .45 1 1V18c0 .55-.45 1-1 1-2.7 0-5.1.7-7 2.2z" fill="#c9a24b"/><path d="M12 7.8v12.4" stroke="#ffffff" stroke-width="1.1"/></svg>
             </span>
             <span class="texts">
               <span class="card-title">人生を本にする</span>
@@ -369,5 +364,12 @@
 
       <footer>工藤 健｜売り込まないセールスの専門家</footer>
     </main>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("sw.js").catch(function () {});
+        });
+      }
+    </script>
   </body>
 </html>
